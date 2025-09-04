@@ -32,7 +32,7 @@ const ForgetPasssword = () => {
       <Card className="w-full max-w-[528px] border-none shadow-none">
         <CardHeader>
           <Image
-            src="/icons/key.png"
+            src="/icons/key.svg"
             alt="forgot password"
             width={48}
             height={48}
