@@ -69,7 +69,7 @@ const ForgetPasssword = () => {
                           className="pl-10"
                           {...field}
                         />
-                      </FormControl>
+                      </FormControl> 
 
                       <button
                         type="button"
